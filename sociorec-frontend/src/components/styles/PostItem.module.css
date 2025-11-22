@@ -1,0 +1,47 @@
+.loveButton {
+
+}
+
+.commentButton {
+
+}
+
+.shareButton {
+
+}
+
+.sendCommentButton {
+
+}
+
+.loveButton:hover {
+    cursor: pointer;
+}
+
+.commentButton:hover {
+    cursor: pointer;
+}
+
+.shareButton:hover {
+    cursor: pointer;
+}
+
+.sendCommentButton:hover {
+    cursor: pointer;
+} 
+
+ /* PostItem.module.css  */
+
+
+  
+  .dropdownMenu {
+    position: relative;
+  }
+  
+  .dropdownToggle {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+  }
+  
